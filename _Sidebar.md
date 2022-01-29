@@ -1,3 +1,3 @@
-# 1
-# 2
+[Requirements](https://github.com/boatcorporation/boatgame/wiki/Requirements)
+
 # 3
